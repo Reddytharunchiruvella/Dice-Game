@@ -1,0 +1,179 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+section {
+  background: linear-gradient(to bottom, orange, red);
+  height: 680px;
+  align-content: center;
+  justify-items: center;
+}
+.main-div {
+  background: linear-gradient(to right, rgb(216, 214, 214) 50%, white 50%);
+  text-align: center;
+  width: 50%;
+  height: 450px;
+  padding: 50px 0px;
+}
+.section-0 i {
+  color: rgb(244, 58, 58);
+}
+.section-0 button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+.section-1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  margin-top: 30px;
+  margin-bottom: 80px;
+  padding: 10px 0px;
+  letter-spacing: 3px;
+}
+.section-1-1 p {
+  font-size: 40px;
+  padding-top: 20px;
+  color: red;
+  font-weight: 200;
+}
+.section-1-1 h2 {
+  font-weight: 300;
+}
+.player {
+  position: relative;
+}
+.active .player::before {
+  content: "";
+  background-color: red;
+  border-radius: 50%;
+  height: 10px;
+  width: 10px;
+  position: absolute;
+  top: 30%;
+  left: -20px;
+}
+.section-2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  margin: 15px 0px;
+}
+.section-2-1 {
+  background-color: red;
+  height: 60px;
+  padding: 10px;
+  font-size: 12px;
+  border-radius: 2px;
+}
+.section-2-1 p {
+  color: white;
+  font-size: 18px;
+  padding: 8px;
+}
+.section-2-2 button {
+  border: none;
+  padding: 10px;
+  background-color: transparent;
+  cursor: pointer;
+}
+#rollhold {
+  display: none;
+}
+.section-3 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 20px 0px;
+}
+.section-3-1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+}
+.section-3-1 input {
+  border: 1px solid red;
+  padding: 4px;
+  opacity: 0.5;
+}
+.section-3-button-2 {
+  background-color: red;
+  color: white;
+  padding: 4px;
+  font-size: 12px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.section-3-button-1 {
+  background-color: blue;
+  color: white;
+  padding: 4px;
+  font-size: 12px;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.close, .ok, .okay {
+  padding: 10px 30px;
+  text-align: center;
+  border-radius: 40px;
+  cursor: pointer;
+}
+.okay {
+  margin-top: 10px;
+}
+#ul {
+  text-align: left;
+}
+#editP{
+  color: red;
+  display: none;
+}
+.inputEdit {
+  padding: 10px 30px;
+  border-radius: 10px;
+  margin: 7px;
+}
+.dice1, .dice2 {
+  border: 1px solid grey;
+  position: absolute;
+  top: 200px;
+  left: 50%;
+  transform: translate(-50%);
+  height: 80px;
+  display: none;
+}
+.dice2 {
+  top: 300px;
+}
+.box-2,
+.box-3,
+.box-4 {
+  border: 1px solid grey;
+  text-align: center;
+  align-content: center;
+  color: white;
+  background-color: rgb(244, 120, 120);
+  box-shadow: 10px 10px 5px rgb(225, 131, 131);
+  position: absolute;
+  top: 190px;
+  left: 50%;
+  height: 300px;
+  width: 40%;
+  line-height: 1.8;
+  transform: translate(-50%);
+  z-index: 10;
+  display: none;
+}
+.box-4 {
+  padding: 0 40px;
+}

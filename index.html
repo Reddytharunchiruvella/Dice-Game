@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <section>
+      <div class="main-div">
+        <div class="section-0">
+          <button id="startGameBtn">
+            <i class="fa fa-flag"></i>START GAME
+          </button>
+          <button id="newGameBtn">
+            <i class="fa fa-circle-plus"></i>NEW GAME
+          </button>
+        </div>
+        <div class="section-1">
+          <div class="section-1-1 active" id="active-1-panel">
+            <div id="gif1"><img src="./images/winner.png" alt="" /></div>
+            <h2 class="player" id="active-1">PLAYER 1</h2>
+            <p id="player-1">0</p>
+          </div>
+          <div>
+            <img src="./images/dice-1.png" alt="" class="dice1" />
+            <img src="./images/dice-1.png" alt="" class="dice2" />
+          </div>
+          <div class="section-1-1" id="active-2-panel">
+            <div id="gif2"><img src="./images/winner.png" alt="" /></div>
+            <h2 class="player" id="active-2">PLAYER 2</h2>
+            <p id="player-2">0</p>
+          </div>
+        </div>
+        <div class="section-2">
+          <div class="section-2-1">
+            CURRENT <br />
+            <p id="current-1">0</p>
+          </div>
+          <div class="section-2-2" id="rollhold">
+            <button id="rollDiceBtn">
+              <i class="fa fa-refresh"></i>ROLL DICE</button
+            ><br />
+            <button id="holdBtn"><i class="fa-solid fa-pause"></i>HOLD</button>
+          </div>
+          <div class="section-2-1">
+            CURRENT <br />
+            <p id="current-2">0</p>
+          </div>
+        </div>
+        <div class="section-3">
+          <div>
+            <button class="section-3-button-1">
+              <i class="fa-solid fa-mug-hot"></i>Normal mode
+            </button>
+          </div>
+          <div class="section-3-1">
+            <div>
+              <button class="section-3-button-2">
+                <i class="fa-solid fa-radiation"></i>Hard mode
+              </button>
+            </div>
+            <div>
+              <input id="input" type="text" placeholder="Final Score" />
+            </div>
+            <div>
+              <button class="section-3-button-2" id="rules">
+                <i class="fa-solid fa-clipboard-list"></i>Rules
+              </button>
+            </div>
+          </div>
+          <div>
+            <button class="section-3-button-1" id="editPly">
+              <i class="fa-regular fa-pen-to-square"></i>Edit Player Name
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="box-2">
+      <h1>Congratulations Buddy !!!</h1>
+      <h2 id="plywon"></h2>
+      <h2 id="score">Score :</h2>
+      <button class="close">Thanks Buddy..</button>
+    </div>
+    <div class="box-3">
+      <h1>Edit Player Names!!!</h1>
+      <p id="editP">Fill the Required Names...?</p>
+      <input
+        class="inputEdit"
+        id="input1"
+        type="text"
+        placeholder="Player1"
+      /><br />
+      <input
+        class="inputEdit"
+        id="input2"
+        type="text"
+        placeholder="Player2"
+      /><br />
+      <button class="ok">OK...</button>
+    </div>
+    <div class="box-4">
+      <h1>Rules Of The Game!!!</h1>
+      <ul id="ul">
+        <li>Enter the player names before the game start.</li>
+        <li>One player has only one chance to roll the dice.</li>
+        <li>
+          Active player gets the second chance to roll the dice,<br />
+          if the both dice score is equal to six.
+        </li>
+      </ul>
+      <button class="okay">Okay...</button>
+    </div>
+    <script src="./dice.js"></script>
+  </body>
+</html>
